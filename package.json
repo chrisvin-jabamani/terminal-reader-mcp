@@ -1,0 +1,25 @@
+{
+  "name": "terminal-reader-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for reading terminal output in Claude Desktop",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "terminal-reader-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "terminal",
+    "claude",
+    "model-context-protocol"
+  ],
+  "author": "chrisvin-jabamani",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.0"
+  }
+}
